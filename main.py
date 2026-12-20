@@ -2,6 +2,12 @@
 """The Funniest One-Line Out-of-Office Auto-Reply — make.fun entry.
 
 Writes one out-of-office auto-reply line to entry.txt.
+
+Selection notes (specificity-first, 10 candidates drafted): the winning
+line beat hotel-mishap and cabin-report rivals because its receipt detail
+(Juror #7, phone confiscated at 9:03 a.m.) feels procedurally real, and
+its close escalates — a third party, the boss, enters as a character
+witness who will lie — instead of stopping at a descriptive punchline.
 """
 
 import os
